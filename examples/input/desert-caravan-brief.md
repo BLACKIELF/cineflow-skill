@@ -1,0 +1,3 @@
+# Desert Caravan Film Commercial
+
+Create a 30-second, 2.39:1 cinematic commercial following four travelers riding camels across dunes. The journey begins in a dark, severe desert and gradually reaches a green oasis, creating restrained hope. Use realistic cinematography. Keep all four identities, earth-toned layered clothing, camel tack, camel markings, travel props, geography, and light direction continuous. No real reference files are supplied; `{{Image 1}}` and `{{Image 2}}` in the example are illustrative responsibility placeholders only. Exclude modern vehicles, text, logos, watermarks, UI, fantasy architecture, and extra people.

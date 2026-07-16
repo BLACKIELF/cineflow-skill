@@ -1,0 +1,4 @@
+interface:
+  display_name: "CineFlow"
+  short_description: "Structure production-ready AI filmmaking workflows"
+  default_prompt: "Use $cineflow to turn my creative brief into a versioned production plan, shot list, prompts, and continuity report."

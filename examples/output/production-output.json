@@ -1,0 +1,33 @@
+{
+  "version": "v1",
+  "project": {"title": "Desert Caravan", "type": "cinematic commercial", "duration_seconds": 30, "aspect_ratio": "2.39:1", "goal": "Move from endurance to restrained hope"},
+  "assumptions": ["The transition occurs across dawn"],
+  "open_questions": ["Confirm final brand and audio treatment"],
+  "references": [
+    {"id": "{{Image 1}}", "controls": ["traveler identity", "wardrobe"], "must_not_control": ["location", "lighting", "camel markings"], "priority": 1},
+    {"id": "{{Image 2}}", "controls": ["dune geography", "oasis vegetation"], "must_not_control": ["identity", "wardrobe", "camel appearance"], "priority": 2}
+  ],
+  "assets": [
+    {"id": "C1-C4", "type": "characters", "identity": "Four distinct adult desert travelers in fixed riding order", "immutable": ["face", "age", "hair", "body proportions", "earth-toned layered wardrobe"], "variable": ["dust", "performance"], "forbidden": ["identity swaps", "wardrobe swaps"]},
+    {"id": "CAM1-CAM4", "type": "animals", "identity": "Four camels with fixed rider assignments", "immutable": ["markings", "tack", "travel bags"], "variable": ["gait phase", "dust"], "forbidden": ["decorative swaps", "extra camels"]},
+    {"id": "LOC1-OAS1", "type": "environment", "identity": "Continuous dune route ending at a sparse green oasis", "immutable": ["travel axis", "horizon logic", "oasis position"], "variable": ["vegetation density", "warmth"], "forbidden": ["modern vehicles", "buildings", "fantasy architecture"]}
+  ],
+  "shots": [
+    {"id": "S01", "purpose": "Establish hardship", "duration_seconds": 5, "framing": "24mm low wide", "camera": "Static, low, cool pre-dawn sidelight", "action": "Four riders enter left-to-right", "continuity": "Leader remains on pale camel"},
+    {"id": "S02", "purpose": "Introduce group", "duration_seconds": 5, "framing": "50mm lateral medium-wide", "camera": "Smooth parallel track at rider-waist height", "action": "All four ride at steady walk", "continuity": "Preserve order, spacing, and crosswind"},
+    {"id": "S03", "purpose": "Show effort", "duration_seconds": 4, "framing": "85mm close detail", "camera": "Shoulder-height stabilized track", "action": "Gloved hand steadies reins as camel walks", "continuity": "Same reins, gloves, tack, and wind"},
+    {"id": "S04", "purpose": "Reveal hope", "duration_seconds": 5, "framing": "35mm rear three-quarter wide", "camera": "Gentle crane rise", "action": "Oasis appears beyond the ridge", "continuity": "Same axis; warmth increases gradually"},
+    {"id": "S05", "purpose": "Cross threshold", "duration_seconds": 6, "framing": "40mm frontal wide", "camera": "Eye-height retreat at matched speed", "action": "Camels slow as vegetation enters frame", "continuity": "No position swaps; light remains camera-left"},
+    {"id": "S06", "purpose": "Resolve", "duration_seconds": 5, "framing": "32mm wide", "camera": "Locked horizon at chest height", "action": "All four stop at water and look ahead", "continuity": "All riders visible; wardrobe and camel assignments locked"}
+  ],
+  "prompts": {
+    "image": "Create a realistic cinematic still of four established desert travelers riding camels toward a green oasis; {{Image 1}} controls only traveler identity and wardrobe; {{Image 2}} controls only geography; preserve riding order, camel markings, tack, props, screen direction, ARRI ALEXA 35, 35mm anamorphic, warm camera-left key, 2.39:1; exclude vehicles, extra people, text, logos, watermarks, UI, fantasy architecture, false HDR, and cheap CGI.",
+    "video": "Generate a 6-second realistic cinematic threshold crossing; preserve four identities, order, wardrobe, camel markings, tack, props, left-to-right direction, and camera-left light; 40mm anamorphic frontal retreat; steady walk, gaze lift, then natural slowdown; coherent crosswind, 2.39:1; exclude swaps, gait jumps, vehicles, extra people, text, logos, watermarks, UI, fantasy architecture, false HDR, and cheap CGI."
+  },
+  "continuity": [
+    {"check": "Identity, wardrobe, camel assignment", "status": "PASS", "recommendation": "Reuse locked asset IDs."},
+    {"check": "Screen and light direction", "status": "PASS", "recommendation": "Keep travel left-to-right and key camera-left."},
+    {"check": "Environment transition", "status": "WARNING", "recommendation": "Increase warmth and vegetation gradually across S03-S05."},
+    {"check": "Reference files", "status": "WARNING", "recommendation": "Bind real files before production; current IDs are policy examples."}
+  ]
+}
